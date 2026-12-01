@@ -77,5 +77,6 @@ Add one object to the `apps` array in `catalog.json`:
 3. Document inputs, outputs, limitations, data handling, accessibility, and
    source provenance.
 4. Test direct navigation and relative assets under `/apps/<app-slug>/`.
+   Load the shared `assets/styles.css` and follow the public visual system guide.
 5. Add the catalog entry and verify the public catalog.
 6. Record the release in version control.

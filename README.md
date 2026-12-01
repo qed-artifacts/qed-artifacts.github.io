@@ -44,6 +44,12 @@ server-side processing, authentication, confidential inputs, durable writes,
 or an independent compliance boundary belongs in a separate repository and
 hosted service, with a catalog link from this site.
 
+## Visual system
+
+Every public page loads `assets/styles.css`, which imports the shared cool-color
+tokens from `assets/theme.css`. Follow [the visual system guide](docs/visual-system.md)
+for new pages and run `node scripts/check-visual-system.mjs` before release.
+
 ## Released glossary page
 
 `dictionary/glossary/index.html` is generated from the public

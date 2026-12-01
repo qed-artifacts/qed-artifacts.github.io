@@ -48,20 +48,20 @@
 .constellation-ring{fill:none;stroke:#b8c9d0;stroke-width:1;opacity:.15}
 .constellation-line{stroke:#d7e7ed;stroke-width:1.2;transition:opacity .2s ease}
 .constellation-line.possible{stroke-dasharray:5 5}
-.constellation-line.selected{stroke:#c8914c;stroke-width:2.5}
+.constellation-line.selected{stroke:#81c7e2;stroke-width:2.5}
 .constellation-reference-line{stroke:#a9ccef;stroke-width:1.5;stroke-dasharray:5 5;opacity:.62}
 .constellation-dot{cursor:pointer;transition:opacity .2s ease,fill .2s ease,r .2s ease}
 .constellation-dot.connected{fill:#81c7e2}
 .constellation-dot.unlinked{fill:#b8c9d0}
 .constellation-dot.navigation-only{fill:#a9ccef}
-.constellation-dot.coverage-candidate{stroke:#a97530;stroke-width:1.4}
-.constellation-dot.quality-anchor{fill:#f5e5bd;stroke:#fff;stroke-width:2.5}
-.constellation-dot.near{fill:#d6ad65}
-.constellation-dot.selected{fill:#c8914c;stroke:#fff;stroke-width:2.5}
+.constellation-dot.coverage-candidate{stroke:#b6cdd5;stroke-width:1.4}
+.constellation-dot.quality-anchor{fill:#dcebf1;stroke:#fff;stroke-width:2.5}
+.constellation-dot.near{fill:#5faed0}
+.constellation-dot.selected{fill:#81c7e2;stroke:#fff;stroke-width:2.5}
 .constellation-label{font-family:var(--sans);font-weight:700;paint-order:stroke fill;stroke:#102837;stroke-width:5;stroke-linejoin:round}
-.constellation-label.selected{fill:#f5e5bd;font-size:25px;opacity:1}
+.constellation-label.selected{fill:#dcebf1;font-size:25px;opacity:1}
 .constellation-label.neighbor{fill:#edf5f7;font-size:17px;opacity:.5;cursor:pointer}
-.constellation-label.anchor{fill:#f5e5bd;font-size:23px;opacity:1;cursor:pointer}
+.constellation-label.anchor{fill:#dcebf1;font-size:23px;opacity:1;cursor:pointer}
 .constellation-label.neighbor:hover{opacity:1}
 .constellation-detail{width:min(100%,900px);min-height:80px;padding:16px 20px;background:var(--white);border:1px solid var(--line);border-left:4px solid var(--green)}
 .constellation-detail-heading{display:flex;align-items:baseline;gap:8px 20px;flex-wrap:wrap}
@@ -75,7 +75,7 @@
 .constellation-neighbors li{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:5px 8px;border:1px solid var(--line);font-size:.73rem}
 .constellation-neighbors li span{color:var(--muted)}
 .constellation-neighbors .neighbor-scope{color:var(--muted);font-size:.68rem}
-.possibility{display:inline-block;padding:2px 5px;background:#f5ead2;color:#704c13;font-size:.67rem;font-style:normal;font-weight:700}
+.possibility{display:inline-block;padding:2px 5px;background:#eaf3f6;color:#365d70;font-size:.67rem;font-style:normal;font-weight:700}
 .constellation-neighbors button{padding:0;border:0;background:none;color:var(--green);font:700 .73rem var(--sans);text-decoration:underline;text-underline-offset:2px;cursor:pointer}
 .constellation-neighbors button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
 .constellation-svg .constellation-dot:hover{stroke:#fff;stroke-width:2}
