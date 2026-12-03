@@ -1,0 +1,59 @@
+.analytics-choice[hidden] { display: none; }
+.analytics-choice {
+  position: fixed;
+  z-index: 1000;
+  right: 1rem;
+  bottom: 1rem;
+  left: 1rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+  max-width: 74rem;
+  margin: 0 auto;
+  padding: 1.1rem 1.3rem;
+  border: 1px solid var(--line, #cbd7da);
+  background: var(--white, #fff);
+  box-shadow: 0 12px 40px #10283733;
+  color: var(--ink, #172936);
+  font: 1rem/1.5 var(--sans, Arial, sans-serif);
+}
+.analytics-choice-copy { max-width: 48rem; }
+.analytics-choice-copy strong { display: block; margin-bottom: .2rem; }
+.analytics-choice-copy p { margin: 0; font-size: .88rem; }
+.analytics-choice-copy a { color: var(--accent, #176b91); text-decoration: underline; }
+.analytics-choice-actions { display: flex; flex-wrap: wrap; gap: .65rem; }
+.analytics-choice-actions button {
+  min-height: 2.75rem;
+  padding: .45rem .9rem;
+  border: 1px solid var(--surface-deep, #173546);
+  background: var(--white, #fff);
+  color: var(--surface-deep, #173546);
+  font: inherit;
+  font-size: .85rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.analytics-choice-actions button[data-analytics-choice="allow"] {
+  background: var(--surface-deep, #173546);
+  color: var(--white, #fff);
+}
+.analytics-choice button:focus-visible,
+.analytics-preferences:focus-visible { outline: 3px solid var(--accent-bright, #81c7e2); outline-offset: 2px; }
+footer .analytics-preferences {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  font-size: .77rem;
+  font-weight: 700;
+  letter-spacing: .03em;
+  cursor: pointer;
+}
+footer .analytics-preferences:hover { color: var(--accent-bright, #81c7e2); }
+footer div { flex-wrap: wrap; }
+@media (max-width: 680px) {
+  .analytics-choice { display: block; max-height: min(75vh, 35rem); overflow-y: auto; }
+  .analytics-choice-actions { margin-top: .9rem; }
+}
