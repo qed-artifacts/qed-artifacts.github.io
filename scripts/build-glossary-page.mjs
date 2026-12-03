@@ -164,7 +164,9 @@ const html = `<!doctype html>
   <meta name="description" content="Released, concise Dictionary of Quality glossary entries. Browse exact public versions compiled from the tagged glossary collection.">
   <link rel="canonical" href="https://qedartifacts.org/dictionary/glossary/">
   <link rel="stylesheet" href="../../assets/styles.css">
+  <link rel="stylesheet" href="../../assets/analytics-consent.css">
   <link rel="stylesheet" href="styles.css">
+  <script src="../../assets/analytics-consent.js" defer></script>
   <script src="constellation.js" defer></script>
   <script src="search.js" defer></script>
 </head>
@@ -208,7 +210,7 @@ const html = `<!doctype html>
     <div class="entry-list" id="entries">${entryGroups}</div>
     <p class="empty" id="no-results" hidden>No released entries match this search.</p>
   </main>
-  <footer><p>QED Artifacts Institute · Dictionary of Quality</p><div><a href="${esc(sourceTree)}">Public object collection</a><a href="/">Home</a></div></footer>
+  <footer><p>QED Artifacts Institute · Dictionary of Quality</p><div><a href="${esc(sourceTree)}">Public object collection</a><a href="/">Home</a><a href="/privacy/">Privacy</a></div></footer>
 </body>
 </html>
 `;

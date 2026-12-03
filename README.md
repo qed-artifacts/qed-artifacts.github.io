@@ -44,6 +44,19 @@ server-side processing, authentication, confidential inputs, durable writes,
 or an independent compliance boundary belongs in a separate repository and
 hosted service, with a catalog link from this site.
 
+## Website analytics
+
+The public pages load `assets/analytics-consent.js` and
+`assets/analytics-consent.css`. The Google Analytics 4 tag for the QED-AI
+Website property (`G-B7RCEWCGDY`) loads only after a visitor allows analytics.
+The privacy notice lives at `/privacy/`, and the footer offers a persistent
+Privacy choices control. New pages must include both shared assets and a
+visible link to that notice. Advertising consent remains denied. The web
+stream has Enhanced Measurement on, with Site Search off; its data-redaction
+settings redact the glossary's `q` and `rq` URL query values. Keep the stream
+settings and privacy notice aligned if the site's search or measurement
+behavior changes.
+
 ## Visual system
 
 Every public page loads `assets/styles.css`, which imports the shared cool-color
